@@ -112,6 +112,7 @@ button:focus {
   padding: 1rem;
   border: 1px solid #7f7f7f;
   border-radius: 10px;
+  position: relative;
 }
 
 .complete-todo {
@@ -156,7 +157,8 @@ button:focus {
   transform: rotate(45deg);
 }
 
-.todo--task-box, #edit-form {
+.todo--task-box {
+  flex: 1;
   width: 80%;
   line-height: 1.5;
   color: #000;
@@ -165,6 +167,11 @@ button:focus {
 #edit-form {
   display: flex;
   gap: .8rem;
+  width: 180px;
+  position: absolute;
+  left: 3rem;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 #edit-form input {
@@ -172,6 +179,7 @@ button:focus {
   padding: .4rem 1.2rem;
   outline-color: #8181fd;
   border-radius: 3px;
+  width: 100%;
 }
 
 #edit-form button {
@@ -181,6 +189,7 @@ button:focus {
   background-color: #8181fd;
   color: #fff;
   cursor: pointer;
+  display: none;
 }
 
 .todo--task-box.completed {
@@ -189,6 +198,7 @@ button:focus {
 }
 
 .todo--task-delete {
+  margin-left: .5rem;
   flex-shrink: 0;
   font-size: 1.2rem;
   cursor: pointer;
@@ -214,11 +224,27 @@ button:focus {
   cursor: pointer;
 }
 
+@media screen and (min-width: 400px) {
+  #edit-form {
+    width: 220px;
+  }
+}
+
+@media screen and (min-width: 500px) {
+  #edit-form {
+    width: 400px;
+  }
+}
+
 @media screen and (min-width: 1025px) {
   .wrapper {
     width: 70%;
     margin: 0 auto;
     padding: 4rem 3rem;
+  }
+
+  #edit-form button {
+    display: block;
   }
 }
 
