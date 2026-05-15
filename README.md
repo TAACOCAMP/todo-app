@@ -33,7 +33,7 @@ The application is designed with a minimal and modern user interface while maint
 
 ## Links
 
-- Live Site URL: https://taacocamp.github.io/todo-app/  
+- Live Site URL: https://taacocamp.github.io/todo-app/ 
 - GitHub Repository: https://github.com/taacocamp/todo-app  
 
 ---
